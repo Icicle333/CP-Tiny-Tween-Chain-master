@@ -51,7 +51,6 @@ class Basics extends Phaser.Scene {
         //create tween chain
         let pearTweenChain = this.tweens.chain({
             targets: verygoodpear,
-            ease: 'Bounce.easeOut',
             loop: 1,
             paused: true,
             tweens: [
@@ -59,6 +58,7 @@ class Basics extends Phaser.Scene {
                     x: w - 64,
                     alpha: 0.5,
                     duration: 500,
+                    ease: 'Bounce.easeOut',
                     angle: 90 
                 },
                 {
